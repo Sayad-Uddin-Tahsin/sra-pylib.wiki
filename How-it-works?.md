@@ -9,7 +9,7 @@ graph TD;
     lib["sra-pylib"]
     sra["Some Random API"]
     lib_processed["sra-pylib Processed Response"]
-    program-- Function/Class Arguments -->lib;
+    program-- Input as Arguments -->lib;
     lib-- Request -->sra;
     sra-- Raw Response -->lib;
     lib-- Processed Response -->lib_processed;
