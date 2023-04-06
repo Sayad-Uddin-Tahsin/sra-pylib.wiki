@@ -6,15 +6,15 @@
 
 ### Modules
 - Animal
-  * Bird
-  * Cat
-  * Dog
-  * Fox
-  * Kangaroo
-  * Koala
-  * Panda
-  * Raccoon
-  * Red Panda
+  * [Bird](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-bird)
+  * [Cat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-cat)
+  * [Dog](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-dog)
+  * [Fox](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-fox)
+  * [Kangaroo](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-kangaroo)
+  * [Koala](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-koala)
+  * [Panda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-panda)
+  * [Raccoon](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-raccoon)
+  * [Red Panda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-redpanda)
 
 ### Exceptions
 * [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound)
