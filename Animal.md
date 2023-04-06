@@ -309,3 +309,244 @@ sra.animal.Kangaroo.save_image("my_kangaroo.png")
 
 </details>
 
+[//]: Koala
+## _class_ **Koala**
+Returns an image link and a fact about a koala.
+
+
+#### Attributes
+- **image_link** (str): The image link of the koala.
+- **fact** (str): A fact about the koala.
+- **raw** (dict): The raw JSON response from the API.
+
+#### Exceptions
+
+- [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
+- [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
+
+
+### <code>**save_image**(_name: str = "koala.png"_)</code>
+Saves the koala image.
+
+#### Parameters
+- **name** (str, optional): The image name/path. Defaults to "koala.png".
+
+#### Returns
+- **[bool](https://docs.python.org/3/library/functions.html#bool)**: True if the image was successfully saved.
+
+#### Exceptions
+- [InvalidFileFormat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#invalidfileformat): Raised when an unsupported file format is given.
+- [ImageRetrieveError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imageretrieveerror): Raised when the image fails to load.
+- [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound): Raised when the image fails to save.
+
+### Example
+```py
+from sra import animal
+
+# Create a new instance of the Koala class
+koala = animal.Koala()
+
+# Get the image link and fact about the koala
+image_link = koala.image_link
+fact = koala.fact
+
+# Save the koala image
+koala.save_image("koala_image.png")
+```
+
+<details>
+
+<summary><h3>Example 2</h3></summary>
+
+```py
+import sra
+
+# Get the image link and fact about the koala without creating a new instance of the Koala class
+image_link = sra.animal.Koala.image_link
+fact = sra.animal.Koala.fact
+
+# Save the koala image
+sra.animal.Koala.save_image("koala_image.png")
+```
+</details>
+
+[//]: Panda
+## _class_ **Panda**
+Returns an image link and a fact about a panda.
+
+
+#### Attributes
+- **image_link** (str): The image link of the panda.
+- **fact** (str): A fact about the panda.
+- **raw** (dict): The raw JSON response from the API.
+
+#### Exceptions
+
+- [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
+- [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
+
+
+### <code>**save_image**(_name: str = "panda.png"_)</code>
+Saves the panda image.
+
+#### Parameters
+- **name** (str, optional): The image name/path. Defaults to "panda.png".
+
+#### Returns
+- **[bool](https://docs.python.org/3/library/functions.html#bool)**: True if the image was successfully saved.
+
+#### Exceptions
+- [InvalidFileFormat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#invalidfileformat): Raised when an unsupported file format is given.
+- [ImageRetrieveError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imageretrieveerror): Raised when the image fails to load.
+- [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound): Raised when the image fails to save.
+
+### Example
+```py
+from sra import animal
+
+# Create a new instance of the Panda class
+panda = animal.Panda()
+
+# Get the image link and fact about the panda
+image_link = panda.image_link
+fact = panda.fact
+
+# Save the panda image
+panda.save_image("panda_image.png")
+```
+
+<details>
+
+<summary><h3>Example 2</h3></summary>
+
+```py
+import sra
+
+# Get the image link and fact about the panda without creating a new instance of the Panda class
+image_link = sra.animal.Panda.image_link
+fact = sra.animal.Panda.fact
+
+# Save the panda image
+sra.animal.Panda.save_image("panda_image.png")
+```
+</details>
+
+[//]: Raccoon
+## _class_ **Raccoon**
+Returns an image link and a fact about a raccoon.
+
+
+#### Attributes
+- **image_link** (str): The image link of the raccoon.
+- **fact** (str): A fact about the raccoon.
+- **raw** (dict): The raw JSON response from the API.
+
+#### Exceptions
+
+- [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
+- [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
+
+
+### <code>**save_image**(_name: str = "raccoon.png"_)</code>
+Saves the raccoon image.
+
+#### Parameters
+- **name** (str, optional): The image name/path. Defaults to "raccoon.png".
+
+#### Returns
+- **[bool](https://docs.python.org/3/library/functions.html#bool)**: True if the image was successfully saved.
+
+#### Exceptions
+- [InvalidFileFormat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#invalidfileformat): Raised when an unsupported file format is given.
+- [ImageRetrieveError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imageretrieveerror): Raised when the image fails to load.
+- [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound): Raised when the image fails to save.
+
+### Example
+```py
+from sra import animal
+
+# Create a new instance of the Raccoon class
+raccoon = animal.Raccoon()
+
+# Get the image link and fact about the raccoon
+image_link = raccoon.image_link
+fact = raccoon.fact
+
+# Save the raccoon image
+raccoon.save_image("raccoon_image.png")
+```
+
+<details>
+
+<summary><h3>Example 2</h3></summary>
+
+```py
+import sra
+
+# Get the image link and fact about the raccoon without creating a new instance of the Raccoon class
+image_link = sra.animal.Raccoon.image_link
+fact = sra.animal.Raccoon.fact
+
+# Save the raccoon image
+sra.animal.Raccoon.save_image("raccoon_image.png")
+```
+
+</details>
+
+[//]: RedPanda
+## _class_ **RedPanda**
+Returns an image link and a fact about a red panda.
+
+#### Attributes
+- **image_link** (str): The image link of the red panda.
+- **fact** (str): A fact about the red panda.
+- **raw** (dict): The raw JSON response from the API.
+
+#### Exceptions
+- [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
+- [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
+
+### <code>**save_image**(_name: str = "red_panda.png"_)</code>
+Saves the red panda image.
+
+#### Parameters
+- **name** (str, optional): The image name/path. Defaults to "red_panda.png".
+
+#### Returns
+- **[bool](https://docs.python.org/3/library/functions.html#bool)**: True if the image was successfully saved.
+
+#### Exceptions
+- [InvalidFileFormat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#invalidfileformat): Raised when an unsupported file format is given.
+- [ImageRetrieveError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imageretrieveerror): Raised when the image fails to load.
+- [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound): Raised when the image fails to save.
+
+### Example
+```py
+from sra import animal
+
+# Create a new instance of the RedPanda class
+red_panda = animal.RedPanda()
+
+# Get the image link and fact about the red panda
+image_link = red_panda.image_link
+fact = red_panda.fact
+
+# Save the red panda image
+red_panda.save_image("red_panda_image.png")
+```
+
+<details>
+
+<summary><h3>Example 2</h3></summary>
+
+```py
+import sra
+
+# Get the image link and fact about the red panda without creating a new instance of the RedPanda class
+image_link = sra.animal.RedPanda.image_link
+fact = sra.animal.RedPanda.fact
+
+# Save the red panda image
+sra.animal.RedPanda.save_image("red_panda_image.png")
+```
+</details>
