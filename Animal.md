@@ -1,3 +1,5 @@
+The animal category provides classes and functions for working with various animals, such as cats, dogs, and red pandas. These tools can be used to retrieve information about animals and perform tasks like saving images of animals. The documentation for this category includes information about each animal class and function, including their parameters, return values, and any exceptions they may raise. By using these tools, you can easily incorporate information and images of animals into your Python projects.
+
 ## _class_ **Bird**
 Returns an image link and a fact about a bird.
 
