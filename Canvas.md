@@ -650,7 +650,7 @@ from sra import canvas
 # Create a new instance of the Misc class
 filters = canvas.Misc()
 
-# Get and save the image
+# Get the HEX Code
 filters.RGBtoHEX("0, 0, 50")
 ```
 
