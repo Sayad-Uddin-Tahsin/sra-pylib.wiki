@@ -150,7 +150,7 @@ Returns the GIF Link of a Wink
 - [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
 
 ### <code>**save_gif**(_name: str = "wink.gif"_)</code>
-Saves the pat gif.
+Saves the wink gif.
 
 #### Parameters
 
