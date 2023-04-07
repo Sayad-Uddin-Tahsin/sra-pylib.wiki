@@ -42,7 +42,7 @@ This error is raised when the length of the comment is greater than `1000` chara
 ## ThemeError
 `ThemeError` is raised when an invalid theme is given. The valid options for theme are `light`, `dark`, or `dim`. Please make sure to choose one of these options for the theme parameter.
 
-### InvalidTemplate
+## InvalidTemplate
 `InvalidTemplate` is raised when an invalid template integer is given. The theme integer must be within `1 - 7`.
 
 ## InvalidBackground
