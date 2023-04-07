@@ -16,6 +16,13 @@
   * [Raccoon](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-raccoon)
   * [Red Panda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animal#class-redpanda)
 
+- Animu
+  * [FacePalm](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animu#class-facepalm)
+  * [Hug](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animu#class-hug)
+  * [Pat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animu#class-pat)
+  * [Wink](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animu#class-wink)
+  * [Quote](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Animu#class-quote)
+
 ### Exceptions
 * [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound)
 * [InvalidFileFormat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#invalidfileformat)
