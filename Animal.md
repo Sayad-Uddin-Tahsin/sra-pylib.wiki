@@ -45,22 +45,6 @@ fact = bird.fact
 # Save the bird image
 bird.save_image("my_bird.png")
 ```
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the bird without creating a new instance of the Bird class
-image_link = sra.animal.Bird.image_link
-fact = sra.animal.Bird.fact
-
-# Save the bird image
-sra.animal.Bird.save_image("my_bird.png")
-```
-
-</details>
 
 [//]: CAT
 
@@ -108,23 +92,6 @@ fact = cat.fact
 cat.save_image("my_cat.png")
 ```
 
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the cat without creating a new instance of the Cat class
-image_link = sra.animal.Cat.image_link
-fact = sra.animal.Cat.fact
-
-# Save the cat image
-sra.animal.Cat.save_image("my_cat.png")
-```
-
-</details>
-
 [//]: Dog
 ## _class_ **Dog**
 Returns an image link and a fact about a dog.
@@ -169,23 +136,6 @@ fact = dog.fact
 # Save the dog image
 dog.save_image("my_dog.png")
 ```
-
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the dog without creating a new instance of the Dog class
-image_link = sra.animal.Dog.image_link
-fact = sra.animal.Dog.fact
-
-# Save the dog image
-sra.animal.Dog.save_image("my_dog.png")
-```
-
-</details>
 
 [//]: Fox
 ## _class_ **Fox**
@@ -232,23 +182,6 @@ fact = fox.fact
 fox.save_image("my_fox.png")
 ```
 
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the fox without creating a new instance of the Fox class
-image_link = sra.animal.Fox.image_link
-fact = sra.animal.Fox.fact
-
-# Save the fox image
-sra.animal.Fox.save_image("my_fox.png")
-```
-
-</details>
-
 [//]: Kangaroo
 ## _class_ **Kangaroo**
 Returns an image link and a fact about a kangaroo.
@@ -293,23 +226,6 @@ fact = kangaroo.fact
 # Save the kangaroo image
 kangaroo.save_image("my_kangaroo.png")
 ```
-
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the kangaroo without creating a new instance of the Kangaroo class
-image_link = sra.animal.Kangaroo.image_link
-fact = sra.animal.Kangaroo.fact
-
-# Save the kangaroo image
-sra.animal.Kangaroo.save_image("my_kangaroo.png")
-```
-
-</details>
 
 [//]: Koala
 ## _class_ **Koala**
@@ -356,22 +272,6 @@ fact = koala.fact
 koala.save_image("koala_image.png")
 ```
 
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the koala without creating a new instance of the Koala class
-image_link = sra.animal.Koala.image_link
-fact = sra.animal.Koala.fact
-
-# Save the koala image
-sra.animal.Koala.save_image("koala_image.png")
-```
-</details>
-
 [//]: Panda
 ## _class_ **Panda**
 Returns an image link and a fact about a panda.
@@ -416,22 +316,6 @@ fact = panda.fact
 # Save the panda image
 panda.save_image("panda_image.png")
 ```
-
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the panda without creating a new instance of the Panda class
-image_link = sra.animal.Panda.image_link
-fact = sra.animal.Panda.fact
-
-# Save the panda image
-sra.animal.Panda.save_image("panda_image.png")
-```
-</details>
 
 [//]: Raccoon
 ## _class_ **Raccoon**
@@ -478,23 +362,6 @@ fact = raccoon.fact
 raccoon.save_image("raccoon_image.png")
 ```
 
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the raccoon without creating a new instance of the Raccoon class
-image_link = sra.animal.Raccoon.image_link
-fact = sra.animal.Raccoon.fact
-
-# Save the raccoon image
-sra.animal.Raccoon.save_image("raccoon_image.png")
-```
-
-</details>
-
 [//]: RedPanda
 ## _class_ **RedPanda**
 Returns an image link and a fact about a red panda.
@@ -536,19 +403,3 @@ fact = red_panda.fact
 # Save the red panda image
 red_panda.save_image("red_panda_image.png")
 ```
-
-<details>
-
-<summary><h3>Example 2</h3></summary>
-
-```py
-import sra
-
-# Get the image link and fact about the red panda without creating a new instance of the RedPanda class
-image_link = sra.animal.RedPanda.image_link
-fact = sra.animal.RedPanda.fact
-
-# Save the red panda image
-sra.animal.RedPanda.save_image("red_panda_image.png")
-```
-</details>
