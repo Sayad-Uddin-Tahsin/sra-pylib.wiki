@@ -1,3 +1,5 @@
+The Canvas Category of this library provides various image manipulation features such as overlays, filters, and memes. With the Canvas Category, you can easily create customized images by providing inputs such as image URLs, text, and colors. Whether you want to add a Wasted overlay to an avatar or generate a meme with custom text, the Canvas Category has got you covered.
+
 [//]: Filter_Main
 # _class_ **Filter**
 The Main Class of Canvas/Filter.
