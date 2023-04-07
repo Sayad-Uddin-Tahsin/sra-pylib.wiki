@@ -41,3 +41,21 @@ This error is raised when the length of the comment is greater than `1000` chara
 
 ## ThemeError
 `ThemeError` is raised when an invalid theme is given. The valid options for theme are `light`, `dark`, or `dim`. Please make sure to choose one of these options for the theme parameter.
+
+### InvalidTemplate
+`InvalidTemplate` is raised when an invalid template integer is given. The theme integer must be within `1 - 7`.
+
+## InvalidBackground
+`InvalidBackground` is raised when an invalid background is given. The valid options for background are `stars`, `stars2`, `rainbowgradient`, `rainbow`, `sunset`, `night`, `blobday`, `blobnight`, `space`, `gaming1`, `gaming2`, `gaming3` or `gaming4`. Make sure to choose one of these options as background.
+
+## InvalidFont
+`InvalidFont` is raised when an invalid font integer is given. The font integer must be within `1 - 10`
+
+## InvalidType
+`InvalidType` is raised when an invalid Type is given. Type must be `join` or `leave`
+
+## InvalidTextColor
+`InvalidTextColor` is raised when an invalid Text Color is given. Text Color must be `red`, `orange`, `yellow`, `green`, `blue`, `indigo`, `purple`, `pink`, `black` or `white`.
+
+## ThresholdError
+`ThresholdError` is raised when an invalid Threshold Power is given. Threshold Power must be within `0 - 255`
