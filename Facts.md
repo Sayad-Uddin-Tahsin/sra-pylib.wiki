@@ -12,6 +12,17 @@ Returns a random Fact about Bird
 - [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
 - [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
 
+### Example
+```py
+from sra import facts
+
+# Create a new instance of the Bird class
+bird = facts.Bird()
+
+# Get the fact about the bird
+fact = bird.fact
+```
+
 
 ## _class_ **Cat**
 Returns a random Fact about Cat
@@ -25,6 +36,16 @@ Returns a random Fact about Cat
 - [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
 - [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
 
+### Example
+```py
+from sra import facts
+
+# Create a new instance of the Cat class
+cat = facts.Cat()
+
+# Get the fact about the cat
+fact = cat.fact
+```
 
 ## _class_ **Dog**
 Returns a random Fact about Dog
@@ -39,6 +60,17 @@ Returns a random Fact about Dog
 - [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
 
 
+### Example
+```py
+from sra import facts
+
+# Create a new instance of the Dog class
+dog = facts.Dog()
+
+# Get the fact about the bird
+fact = dog.fact
+```
+
 ## _class_ **Fox**
 Returns a random Fact about Fox
 
@@ -51,6 +83,16 @@ Returns a random Fact about Fox
 - [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
 - [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
 
+### Example
+```py
+from sra import facts
+
+# Create a new instance of the Fox class
+fox = facts.Fox()
+
+# Get the fact about the bird
+fact = fox.fact
+```
 
 ## _class_ **Koala**
 Returns a random Fact about Koala
@@ -64,6 +106,16 @@ Returns a random Fact about Koala
 - [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
 - [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
 
+### Example
+```py
+from sra import facts
+
+# Create a new instance of the Koala class
+koala = facts.Koala()
+
+# Get the fact about the bird
+fact = koala.fact
+```
 
 ## _class_ **Panda**
 Returns a random Fact about Panda
@@ -76,3 +128,14 @@ Returns a random Fact about Panda
 
 - [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
 - [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
+
+### Example
+```py
+from sra import facts
+
+# Create a new instance of the Panda class
+panda = facts.Panda()
+
+# Get the fact about the panda
+fact = panda.fact
+```
