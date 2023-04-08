@@ -75,12 +75,12 @@
     * [Wasted](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#wastedavatar_url-str-name-str--imagepng)
 
 - Facts
-  * [Bird](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-bird)
-  * [Cat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-cat)
-  * [Dog](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-dog)
-  * [Fox](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-fox)
-  * [Koala](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-koala)
-  * [Panda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-panda)
+  * [Bird](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Facts#class-bird)
+  * [Cat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Facts#class-cat)
+  * [Dog](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Facts#class-dog)
+  * [Fox](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Facts#class-fox)
+  * [Koala](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Facts#class-koala)
+  * [Panda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Facts#class-panda)
 
 - Image
   * [Bird](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-bird)
