@@ -37,6 +37,7 @@
     * [Red](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#redavatar_url-str-name-str--imagepng)
     * [Sepia](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#sepiaavatar_url-str-name-str--imagepng)
     * [Threshold](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#thresholdavatar_url-str-threshold-int--100-name-str--imagepng)
+
   * [Misc](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#class-misc)
     * [Blur](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#bluravatar_url-str-name-str--imagepng)
     * [CircleCrop](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#circlecropavatar_url-str-name-str--imagepng)
@@ -63,6 +64,7 @@
     * [TransgenderBorder](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#transgenderborderavatar_url-str-name-str--imagepng)
     * [Tweet](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#tweetdisplay_name-str-username-str-avatar_url-str-comment-str-replynumber-int--none-likenumber-int--none-retweetnumber-int--none-theme-str--light-name-str--imagepng)
     * [YoutubeComment](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#youtubecommentusername-str-avatar_url-str-comment-str-name-str--imagepng)
+
   * [Overlay](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#class-overlay)
     * [Comrade](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#comradeavatar_url-str-name-str--imagepng)
     * [Gay](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#gayavatar_url-str-name-str--imagepng)
@@ -71,6 +73,29 @@
     * [Passed](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#passedavatar_url-str-name-str--imagepng)
     * [Triggered](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#triggeredavatar_url-str-name-str--imagegif)
     * [Wasted](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Canvas#wastedavatar_url-str-name-str--imagepng)
+
+- Facts
+  * [Bird](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-bird)
+  * [Cat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-cat)
+  * [Dog](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-dog)
+  * [Fox](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-fox)
+  * [Koala](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-koala)
+  * [Panda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-panda)
+
+- Image
+  * [Bird](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-bird)
+  * [Cat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-cat)
+  * [Dog](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-dog)
+  * [Fox](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-fox)
+  * [Kangaroo](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-kangaroo)
+  * [Koala](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-koala)
+  * [Panda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-panda)
+  * [Pikachu](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-pikachu)
+  * [Raccoon](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-raccoon)
+  * [RedPanda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-redpanda)
+  * [Whale](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-whale)
+
+
 ### Exceptions
 * [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound)
 * [InvalidFileFormat](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#invalidfileformat)
