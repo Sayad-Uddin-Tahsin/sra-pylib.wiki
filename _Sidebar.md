@@ -95,6 +95,14 @@
   * [RedPanda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-redpanda)
   * [Whale](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-whale)
 
+### Others
+* [Base64](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-base64)
+  * [encode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#encodetext-str)
+  * [decode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#decodebase64-str)
+* [Binary](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-binary)
+  * [encode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#encodetext-str-1)
+  * [decode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#decodebinary-str)
+* [Bot Token](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-bottoken)
 
 ### Exceptions
 * [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound)
