@@ -1,3 +1,6 @@
+The Others category provides a range of miscellaneous functionalities such as encoding and decoding of Base64 and Binary formats. It also allows users to access a vast collection of jokes and lyrics, as well as look up the definitions of words.
+
+
 [//]: Base64_Main
 # _class_ **Base64**
 The Main Class of Base64
@@ -142,4 +145,86 @@ btoken = others.BotToken("12345678912345678")
 
 # Get the token
 token = btoken.token
+```
+
+## _class_ **Dictionary**
+Get the Definition of any Word!
+
+#### Parameters
+- **word** (str): The ward to search for
+
+#### Attributes
+- **definition** (str): The definition of the word
+- **raw** (dict): The raw JSON response from the API.
+
+#### Exceptions
+
+- [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
+- [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
+
+### Example
+```py
+from sra import others
+
+# Create a new instance of the Disctionary class
+dictionary = others.Dictionary("Hello")
+
+# Get the token
+definition = dictionary.definition
+```
+
+## _class_ **Joke**
+Get a random Jokes
+
+#### Attributes
+- **joke** (str): The Joke
+- **raw** (dict): The raw JSON response from the API.
+
+#### Exceptions
+
+- [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
+- [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
+
+### Example
+```py
+from sra import others
+
+# Create a new instance of the Joke class
+jokes = others.Joke()
+
+# Get the Joke
+joke = jokes.joke
+```
+
+
+## _class_ **Lyrics**
+Get Lyrics by Name
+
+#### Parameters
+- **name** (str): The song name to search lyrics for
+
+#### Attributes
+- **title** (str): The song Title
+- **author** (str): The song Author
+- **lyrics** (str): The song Lyrics
+- **thumbnail** (str): The song Thumbnail
+- **link** (str): The song Link
+- **disclaimer ** (str): The song Disclaimer
+- **structured** (str): The song in a structured way contains all the attributes
+- **raw** (dict): The raw JSON response from the API.
+
+#### Exceptions
+
+- [APITimeout](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apitimeout): Raised when the API takes too long to respond.
+- [APIError](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#apierror): Raised when the API returns an error.
+
+### Example
+```py
+from sra import others
+
+# Create a new instance of the Lyrics class
+song = others.Lyrics("Space Oddity by Chris Hadfield")
+
+# Get the Lyrics
+lyrics = song.lyrics
 ```
