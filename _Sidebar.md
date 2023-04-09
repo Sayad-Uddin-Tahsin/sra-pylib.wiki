@@ -95,14 +95,23 @@
   * [RedPanda](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-redpanda)
   * [Whale](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Image#class-whale)
 
-### Others
-* [Base64](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-base64)
+- Others
+  * [Base64](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-base64)
   * [encode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#encodetext-str)
   * [decode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#decodebase64-str)
-* [Binary](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-binary)
+  * [Binary](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-binary)
   * [encode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#encodetext-str-1)
   * [decode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#decodebinary-str)
-* [Bot Token](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-bottoken)
+  * [Bot Token](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-bottoken)
+  * [Dictionary](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-dictionary)
+  * [Joke](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-joke)
+  * [Lyrics](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-lyrics)
+
+- Pokemon
+  * [Ability](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Pokemon#class-ability)
+  * [Item](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Pokemon#class-item)
+  * [Move](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Pokemon#class-move)
+  * [Pokedex](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Pokemon#class-pokedex)
 
 ### Exceptions
 * [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound)
