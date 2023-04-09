@@ -2,7 +2,9 @@
 
 ### General Information
 - [Introduction](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki)
-- [How it works?](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/How-it-works%3F)
+- [Installation](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki#installation)
+- [How it works?](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki#how-it-works)
+- [Bug Report](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki#bug-report)
 
 ### Modules
 - Animal
