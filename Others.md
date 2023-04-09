@@ -223,7 +223,7 @@ Get Lyrics by Name
 from sra import others
 
 # Create a new instance of the Lyrics class
-song = others.Lyrics("Space Oddity by Chris Hadfield")
+song = others.Lyrics("Starman")
 
 # Get the Lyrics
 lyrics = song.lyrics
