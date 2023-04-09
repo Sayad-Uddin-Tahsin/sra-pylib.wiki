@@ -97,11 +97,11 @@
 
 - Others
   * [Base64](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-base64)
-  * [encode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#encodetext-str)
-  * [decode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#decodebase64-str)
+    * [encode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#encodetext-str)
+    * [decode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#decodebase64-str)
   * [Binary](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-binary)
-  * [encode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#encodetext-str-1)
-  * [decode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#decodebinary-str)
+    * [encode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#encodetext-str-1)
+    * [decode](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#decodebinary-str)
   * [Bot Token](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-bottoken)
   * [Dictionary](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-dictionary)
   * [Joke](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Others#class-joke)
@@ -112,6 +112,12 @@
   * [Item](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Pokemon#class-item)
   * [Move](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Pokemon#class-move)
   * [Pokedex](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Pokemon#class-pokedex)
+
+- Chatbot
+  * [get_response](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Chatbot#get_responsekey-str-prompt-str)
+
+- Welcome (Free)
+  * [WelcomeLeaveFree](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Welcome-(Free)#class-welcomeleavefree)
 
 ### Exceptions
 * [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound)
