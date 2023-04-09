@@ -12,6 +12,30 @@ pip install sra-pylib
 ```
 Once the installation is complete, you can import the module in your Python code and start using the APIs provided by Some Random API.
 
+## How it works?
+With sra-pylib you can get access to various APIs to get random facts, images, and more from your Project. When you use the sra-pylib module in your Python project, the module receives your request and sends it to Some-Random-API. Then, it processes the response returned by the API and provides it to your program.
+
+The response time of the module depends on your internet speed and the response time of Some-Random-API. Generally, it takes a few seconds to receive the response from the API and process it, but it can vary depending on the complexity of the request and the speed of your internet connection.
+
+Here's a graphical representation of how the sra-pylib module works:
+```mermaid
+graph TD;
+    program["Your Program"]
+    lib["sra-pylib"]
+    sra["Some Random API"]
+    lib_processed["sra-pylib Processed Response"]
+    program-- Input as Arguments -->lib;
+    lib-- Request -->sra;
+    sra-- Raw Response -->lib;
+    lib-- Processed Response -->lib_processed;
+    lib_processed-- Output -->program;
+```
+
+When you use the sra-pylib module in your Python program, it acts as a mediator between your program and Some-Random-API. It sends your request to the API and receives the response, and then it processes the response and returns it to your program through various attributes.
+
+Overall, the sra-pylib module makes it easy to access the various APIs provided by Some-Random-API in your Python program. With just a few lines of code, you can get random facts, images, and other data to use in your projects.
+
+
 ## Bug Report
 If you encounter any bugs while using sra-pylib, please report them by opening a new issue on the [GitHub repository](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/issues). When reporting a bug, please include the following information:
 
