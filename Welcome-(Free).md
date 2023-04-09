@@ -44,6 +44,9 @@ Make Welcome or Leave image for free!
 ```py
 from sra import welcome
 
+# Discord Avatar
+avatar_url = "https://res.cloudinary.com/dvx7o1atn/image/upload/v1680858950/Tahsin_AVATR_astronaut_yannbh.png"
+
 # Save the Image
 welcome.WelcomeLeaveFree(5, 'gaming4', 'join', 'Tahsin', avatar_url, '0242', "Random Server", 900, 'indigo', key="API_KEY")
 ```
