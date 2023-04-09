@@ -40,10 +40,6 @@ Make Welcome or Leave image for free!
 
 - [ImageNotFound](https://github.com/Sayad-Uddin-Tahsin/sra-pylib/wiki/Exceptions#imagenotfound): Raised when fails to save the image.
 
-##### Returns
-
-- **[bool](https://docs.python.org/3/library/functions.html#bool)**: Returns True if the image was successfully saved.
-
 ### Example
 ```py
 from sra import welcome
