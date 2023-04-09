@@ -120,7 +120,7 @@ Get Pokemon information
 - **abilities** (list): Pokedex Abilities
 - **height** (str): Pokedex Height
 - **weight** (str): Pokedex Weight
-- **base_experience ** (str): Pokedex Base Experience
+- **base_experience** (str): Pokedex Base Experience
 - **egg_groups** (list): Pokedex Egg Groups
 - **stats** (class)
   * #### Attributes
