@@ -1,6 +1,6 @@
 sra-pylib is a Python wrapper for the [Some Random API](https://some-random-api.ml/), a collection of various APIs that provide different types of information, such as facts, memes, and images. With sra-pylib, you can easily access these APIs and retrieve data using Python code.
 
-The sra-pylib module offers a simple and intuitive way to interact with the Some Random API. It provides a set of classes and methods that you can use to make requests to the API and receive responses in various formats, such as JSON, text, or binary data. You can use sra-pylib to build applications that use the Some Random API for a wide range of purposes, such as generating random memes, retrieving facts about animals, or getting information about a particular country.
+The sra-pylib module offers a simple and intuitive way to interact with the Some Random API. It provides a set of classes and methods that you can use to make requests to the API and receive responses in different formats, such as JSON (Raw Response), text. You can use sra-pylib to build applications that use the Some Random API for a wide range of purposes, such as retrieving facts and image link about animals, fact and filtering images.
 
 sra-pylib is designed to be easy to use and flexible. It includes comprehensive documentation and examples to help you get started quickly with Some-Random-API. Whether you're a beginner or an experienced Python developer, sra-pylib can help you access Some Random API easily and efficiently.
 
